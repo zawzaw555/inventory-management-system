@@ -1,0 +1,39 @@
+.quick-actions {
+	display: flex;
+	flex-direction: column;
+	text-align: left;
+	background-color: var(--main-bg);
+	border: 1px solid var(--border-color);
+	border-radius: 12px;
+	margin-bottom: 14px;
+	padding: 20px;
+	box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+
+.quick-heading h2 {
+	font-size: 23px;
+	font-weight: 600;
+	color: var(--text-dashboard);
+}
+
+.quick-grid {
+	display: grid;
+	grid-template-columns: repeat(3,minmax(0,1fr));
+	gap: 20px;
+}
+
+.quick-card {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: var(--main-bg);
+	margin-top: 6px;
+	padding: 12px 0;
+	border: 1px solid var(--border-color);
+	border-radius: 12px;
+	box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+
+.quick-card:hover {
+	background-color: var(--sidebar-light-hover-bg);
+}
