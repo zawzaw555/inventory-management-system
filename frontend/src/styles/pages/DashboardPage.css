@@ -1,0 +1,22 @@
+.dashboard {
+	width: 100%;
+	text-align: left;
+	color: var(--text-dashboard);
+}
+
+.dashboard-heading {
+	margin-bottom: 28px;
+}
+
+.dashboard-heading h1 {
+	font-size: 28px;
+	font-weight: 600;
+	color: var(--text-dashboard);
+	margin: 0 0 8px;
+}
+
+.dashboard-heading p {
+	color: var(--text-sub);
+	margin: 0;
+	font-size: 14px;
+}
