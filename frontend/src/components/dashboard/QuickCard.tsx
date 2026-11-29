@@ -9,7 +9,7 @@ export default function QuickCard (
 ) {
 	return (
 		<Link to={to} className='quick-card'>
-			{name}
+			<p>{name}</p>
 		</Link>
 	)
 }

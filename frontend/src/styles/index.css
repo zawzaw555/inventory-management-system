@@ -17,7 +17,7 @@
 	
 	color-scheme: light;
 	--text-dashboard: #1e293b;
-	--text-sub: #64748b;
+	--text-sub: rgb(96, 108, 129);
 	--text-white: #fff;
 	--text-title: #94a3b8;
 	--text-sidebar: #e2e8f0;
